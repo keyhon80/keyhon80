@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://keyhon.me">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&center=true&vCenter=true&width=560&lines=Information+Systems+student+at+SMU;Cybersecurity+%7C+AI+%7C+Fintech;CEH+Master+%C2%B7+Magnet+Certified+Forensics+Examiner" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&center=true&vCenter=true&width=560&lines=Information+Systems+student+at+SMU;Cybersecurity+%7C+AI+%7C+Fintech;CEH+Master+%C2%B7+MCFE" alt="Typing intro" />
   </a>
 </p>
 
