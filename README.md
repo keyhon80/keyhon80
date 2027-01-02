@@ -13,12 +13,13 @@
 
 ## About me
 
-I study Information Systems at Singapore Management University, after a diploma in Infocomm Security Management at Singapore Polytechnic. I work on cybersecurity, AI and data tooling, and I like building small tools that save people time.
+I am currently studying Information Systems at Singapore Management University.
+With a diploma in Infocomm Security Management at Singapore Polytechnic. 
+I work on cybersecurity, AI and data tooling, and I like building small tools that saves people time.
 
-- 🔐 Certified Ethical Hacker (CEH Master) and Magnet Certified Forensics Examiner
-- 🎤 Presented my polytechnic final-year project, AI Network Watcher, at STANDCON
-- 🚩 Take part in CTFs and hackathons, and write up what I learn
-- 🛼 President of the SMUX Skating Executive Committee
+- 🔐 Certified Ethical Hacker (CEH Master) and Magnet Certified Forensics Examiner (MCFE)
+- 🎤 Presented my polytechnic final-year project, AI Network Watcher, at STANDCON 2023
+- 🚩 Take part in CTFs and hackathons
 - 📫 More about my work at [keyhon.me](https://keyhon.me)
 
 ## Tools I use
